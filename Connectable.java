@@ -9,6 +9,7 @@ import java.io.IOException;
  *
  */
 public interface Connectable {
+	System.out.println("Hello");
 	public void connect() throws IOException;
 	public void send(String message);	
 	public String receive();
